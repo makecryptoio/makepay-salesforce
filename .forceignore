@@ -1,0 +1,13 @@
+**/.DS_Store
+**/node_modules
+**/.git
+**/.github
+package.json
+package-lock.json
+scripts
+docs
+README.md
+SECURITY.md
+CONTRIBUTING.md
+CHANGELOG.md
+

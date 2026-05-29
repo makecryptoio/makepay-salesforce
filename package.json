@@ -1,0 +1,23 @@
+{
+  "name": "@makepay/salesforce",
+  "version": "0.1.0",
+  "description": "Salesforce DX package source for MakePay payment links and webhooks.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "npm run validate",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "salesforce",
+    "apex",
+    "flow",
+    "payments",
+    "webhooks"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+
